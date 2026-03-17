@@ -1,0 +1,7 @@
+11:18:46 **** Incremental Build of configuration Debug for project ProgramasC ****
+Info: Internal Builder is used for build
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -o programa1.o "..\\programa1.c" 
+gcc -o ProgramasC.exe programa1.o 
+
+11:18:47 Build Finished. 0 errors, 0 warnings. (took 556ms)
+

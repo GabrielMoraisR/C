@@ -1,0 +1,10 @@
+//Aula sobre variaveis
+#include <stdio.h>
+
+int main() {
+	int idade;
+	// Função para escrever algo na saida padrão (Consle)
+	printf("Qual é a sua idade? ");
+	scanf("%d", &idade);
+	return 0;
+}

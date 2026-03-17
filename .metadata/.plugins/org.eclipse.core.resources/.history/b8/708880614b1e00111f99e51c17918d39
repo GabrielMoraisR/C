@@ -1,0 +1,6 @@
+#include <stdio.h>
+
+int main() {
+	print("Gabriel de Almeida");
+	return 0;
+}

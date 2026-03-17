@@ -1,0 +1,8 @@
+//Aula sobre variaveis
+#include <stdio.h>
+
+int main() {
+	// Função para escrever algo na saida padrão (Consle)
+	printf("Qual é a sua idade? ");
+	return 0;
+}

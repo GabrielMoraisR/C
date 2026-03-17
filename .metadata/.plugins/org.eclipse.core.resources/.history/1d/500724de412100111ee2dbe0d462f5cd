@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main() {
+    int idade;
+
+    printf("Qual é a sua idade? \n");  // \n força aparecer
+    scanf("%d", &idade);
+    return 0;
+}
